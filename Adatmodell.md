@@ -1,1 +1,1 @@
-![adatmodell](http://www.kepfeltoltes.eu/view.php?filename=316parkhub_adatmodell.png)
+![adatmodell](https://github.com/ottokristof98/parkolohaz/blob/959b4ea354ef99626f826354ab21b977902be40d/parkhub_adatmodell.png)
