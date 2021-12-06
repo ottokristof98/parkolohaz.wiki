@@ -1,6 +1,6 @@
 A wiki a “ParkHub” projekt dokumentációját tartalmazza.
 
-## Csapattagok:
+## Csapattagok
 
 Kiss Ottó Kristóf
 
