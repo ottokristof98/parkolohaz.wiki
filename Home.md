@@ -4,7 +4,7 @@ Kiss Ottó Kristóf
 
 Méhes Mátyás
 
-Máté Vidovics
+Vidovics Máté
 
 Pósa Péter
 
