@@ -1,10 +1,10 @@
 # Bejelentkező felület
 
-Az oldalon horizontálisan középen lekerekített téglalap. A felső oldal felénél “avatar.png”, alatta “Bejelentkezés” cím. A következő mezők vannak a cím alatt: Felhasználónév, jelszó. Ezek alatt bejelentkezés gomb. A gomb alatt regisztrációra átirányító link. Bejelentkezés gombra kattintva ellenőrzésre kerülnek a megadott adatok, formailag és tartalmilag. Ha sikeres a belépés, akkor átirányításra kerül a felhasználó a parkolóházakat listázó oldalra. Ha a regisztrációs gombra kattint, átirányításra kerül a regisztrációs oldalra.
+Az oldalon horizontálisan középen lekerekített téglalap. A felső oldal felénél “avatar.png”, alatta “Bejelentkezés” cím. A következő mezők vannak a cím alatt: Felhasználónév, jelszó. Ezek alatt bejelentkezés gomb. A gomb alatt regisztrációra átirányító link. Ha sikeres a belépés, akkor átirányításra kerül a felhasználó a parkolóházakat listázó oldalra. Ha a regisztrációs gombra kattint, átirányításra kerül a regisztrációs oldalra.
 
 # Regisztrációs felület
 
-A bejelentkező felülettel megegyező alap, “Regisztráció” címmel, a kitöltendő mezők a következők: Vezetéknév, keresztnév, felhasználónév, email és jelszó. A mezők alatt gomb a regisztráció befejezéséhez. A gombra kattintva megtörténik a megadott adatok formai és tartalmi ellenőrzése. A regisztrációs gomb alatt link a bejelentkező felületre.
+A bejelentkező felülettel megegyező alap, “Regisztráció” címmel, a kitöltendő mezők a következők: Vezetéknév, keresztnév, felhasználónév, email és jelszó. A mezők alatt gomb a regisztráció befejezéséhez. A regisztrációs gomb alatt link a bejelentkező felületre.
 
 # Felhasználói nézet
 
