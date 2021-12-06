@@ -1,12 +1,12 @@
-# Bejelentkező felület: 
+# Bejelentkező felület
 
 Az oldalon horizontálisan középen lekerekített téglalap. A felső oldal felénél “avatar.png”, alatta “Bejelentkezés” cím. A következő mezők vannak a cím alatt: Felhasználónév, jelszó. Ezek alatt bejelentkezés gomb. A gomb alatt regisztrációra átirányító link. Bejelentkezés gombra kattintva ellenőrzésre kerülnek a megadott adatok, formailag és tartalmilag. Ha sikeres a belépés, akkor átirányításra kerül a felhasználó a parkolóházakat listázó oldalra. Ha a regisztrációs gombra kattint, átirányításra kerül a regisztrációs oldalra.
 
-# Regisztrációs felület: 
+# Regisztrációs felület
 
 A bejelentkező felülettel megegyező alap, “Regisztráció” címmel, a kitöltendő mezők a következők: Vezetéknév, keresztnév, felhasználónév, email és jelszó. A mezők alatt gomb a regisztráció befejezéséhez. A gombra kattintva megtörténik a megadott adatok formai és tartalmi ellenőrzése. A regisztrációs gomb alatt link a bejelentkező felületre.
 
-# Felhasználói nézet: 
+# Felhasználói nézet
 
 A felhasználó bejelentkezést követően a felhasználói felületre jut. Ezen a felületen megtalálható az összes elérhető parkolóház/garázs. Az oldal tetején menüsáv helyezkedik el. A menüsáv bal oldalán az oldal logója (parkhub.png) található. A menüsáv többi eleme jobb oldalra igazítva, melyek a következők: Garázs, Történet, Kijelentkezés. A garázs elemre kattintva a felhasználó abba a nézetbe jut, ahol mindegyik elérhető garázs megtalálható. A böngésző ablak méretének függvényében elrendezve. A következő elem a Történet menüpont, erre kattintva a felhasználó átirányításra kerül egy másik oldalra, ahol a szolgáltatásról talál információkat. A következő elem a kijelentkezés, erre kattintva a felhasználót kilépteti a rendszer, és átirányítja a bejelentkező oldalra. A felhasználói nézetben megtalálható mindegyik garázsnál az egér rávitelét követően látszik az adott létesítmény maximális férőhelyek száma és az aktuálisan elérhető helyek száma is. Ezek alatt a parkolóház neve található. Ez alatt egy “Foglalás” gomb, melyre kattintva a felhasználó átirányításra kerül a foglalás oldalra. 
 A foglalás oldal a következő elrendezéssel rendelkezik. Az oldal tetején menüsáv helyezkedik el. A menüsáv bal oldalán az oldal logója (parkhub.png) található. A menüsáv többi eleme jobb oldalra igazítva, melyek a következők: Garázs, Történet, Kijelentkezés. Az oldal további elemei: Parkolóház választó lista, ahol a felhasználó kiválasztja, hogy hol szeretne helyet foglalni. Alatta mező a rendszám megadásához, az alatt pedig mező a dátum kiválasztásához. A mezők alatt gomb a foglalás indításához. A gombra kattintva megtörténik a mezők tartalmi ellenőrzése.
